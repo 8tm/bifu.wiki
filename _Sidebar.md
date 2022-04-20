@@ -1,0 +1,6 @@
+![npm module](https://github.com/8tm/bifu/wiki/bifu_wiki_logo.png)
+  * [Home](./Home)
+  * [Tool](./Tool)
+    * [Installation](./Tool____installation)
+    * [Usage](./Tool____usage)
+    * [Uninstallation](./Tool____uninstallation)

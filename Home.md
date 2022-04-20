@@ -1,29 +1,14 @@
-Welcome to the bifu wiki!
-Markdown:
-# ha1
-## ha2
-### ha3
-[link text to example.com](http://www.example.com)
+# B.I.F.U. WIKI
 
-![ALT url to file: http:///www.server.com/image.jpg](http:///www.server.com/image.jpg)
+This repository was created as a helper for me and for others which would like to use this tool.
 
-**Bolder**
+### Requirements
+- Linux O.S. (**Those scripts hasn't been tested on the following operating systems: Windows, MacOS !!!**) 
+- Python >= 3.8 (Probably works also on 3.7 and 3.6 but I never tested)
+- Python libraries (Please check pyproject.toml file)
 
-_Italic_
+### Installation
 
-`code`
-
-* list item 1
-* list item 2
-* list item 3
-
-1. list item 1
-1. list item 2
-1. list item 3
-
-
-> tabbed
-
-Horizontal rule
-***
-
+```shell
+pip install bifu
+```
